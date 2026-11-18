@@ -215,6 +215,10 @@
             {
               "finish": "any",
               "src": "/img/uploads/ocean_irregular_platter_large.jpg"
+            },
+            {
+              "finish": "any",
+              "src": "/img/uploads/ocean_platter_small.jpg"
             }
           ]
         },
@@ -250,7 +254,11 @@
       "sizeLabel": "Size",
       "ranges": true,
       "blurb": "Larger platters for sharing, in irregular and rustic shapes.",
-      "rangeList": null,
+      "rangeList": [
+        "ocean",
+        "mountain",
+        "sunset"
+      ],
       "short": "Serving platter",
       "options": [
         {
