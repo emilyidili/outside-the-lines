@@ -84,14 +84,14 @@
             {
               "label": "35cm",
               "price": 115,
-              "stock": "out",
+              "stock": "in",
               "link": "",
               "linkClean": ""
             },
             {
               "label": "45cm",
               "price": 150,
-              "stock": "out",
+              "stock": "in",
               "link": "",
               "linkClean": ""
             }
@@ -120,14 +120,14 @@
             {
               "label": "33cm",
               "price": 115,
-              "stock": "out",
+              "stock": "in",
               "link": "",
               "linkClean": ""
             },
             {
               "label": "46cm",
               "price": 150,
-              "stock": "out",
+              "stock": "in",
               "link": "",
               "linkClean": ""
             }
@@ -206,7 +206,7 @@
             {
               "label": "50cm",
               "price": 175,
-              "stock": "out",
+              "stock": "in",
               "link": "",
               "linkClean": ""
             }
@@ -230,14 +230,14 @@
             {
               "label": "30cm",
               "price": 70,
-              "stock": "out",
+              "stock": "in",
               "link": "",
               "linkClean": ""
             },
             {
               "label": "45cm",
               "price": 125,
-              "stock": "out",
+              "stock": "in",
               "link": "",
               "linkClean": ""
             }
@@ -303,7 +303,7 @@
             {
               "label": "Set of 4",
               "price": 45,
-              "stock": "out",
+              "stock": "in",
               "link": "",
               "linkClean": ""
             }
